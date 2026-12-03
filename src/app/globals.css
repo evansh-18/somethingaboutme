@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --background: #123f70;
+  --foreground: #ffffff;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), sans-serif;
+}
+
+.hero-sky {
+  background:
+    radial-gradient(ellipse 80% 62% at 52% 38%, rgba(126, 184, 230, 0.22), transparent 70%),
+    linear-gradient(168deg, #103f72 0%, #1a568f 26%, #2a72b4 52%, #4290d2 76%, #78b0e4 100%);
+}
+
+.portrait-fade {
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    #000 0%,
+    #000 34%,
+    rgba(0, 0, 0, 0.85) 44%,
+    rgba(0, 0, 0, 0.35) 52%,
+    transparent 60%
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    #000 0%,
+    #000 34%,
+    rgba(0, 0, 0, 0.85) 44%,
+    rgba(0, 0, 0, 0.35) 52%,
+    transparent 60%
+  );
+}
