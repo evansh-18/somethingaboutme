@@ -1,36 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Devansh Indoriya
 
-## Getting Started
+A single-page portfolio. The hero, Rajasthan, Waves, Bengaluru, Tresra, and Horizon play as one fixed page, and a closing chapter ends the story.
 
-First, run the development server:
+## Run it
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The dev server listens on [http://127.0.0.1:43123](http://127.0.0.1:43123).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run build
+npm start
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+`npm start` serves the production build on the same port.
 
-## Learn More
+## Scroll
 
-To learn more about Next.js, take a look at the following resources:
+The page is one fixed stage. Document scroll drives it, but the stage itself does not travel.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Between chapters the gradient changes colour in place, blended in OKLab so the shift stays clean. The current chapter fades, blurs, and settles back while the next one fades in. There is no sliding band and no seam.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Each story chapter holds, then its beats appear one at a time above the big word. The type is large, a stroked numeral sits behind it, and a line drawing draws itself in the open centre. A rail of the chapter’s steps marks which one is showing. Each beat fades out before the next fades in.
 
-## Deploy on Vercel
+On a fine pointer the peacock feather is the cursor. The feather sits on the pointer and a ring trails it, growing over links. It takes the ink of the chapter on screen. Touch screens and reduced motion keep the system cursor.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The last chapter is the close: an email, LinkedIn, GitHub, and X, then a footer with the chapters and a way back to the top. Those links live in `lib/contact.ts`.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Huge words use Michroma. Everything else uses Outfit. The portrait is `public/devansh-cutout.png`. The right-side plates and bottom edges are the SVG files in `public/`. The feather is `public/feather.png`, masked into the current ink.
+
+## Chapters
+
+Story, Tresra, and Contact in the header jump to Rajasthan, Tresra, and the closing page.
